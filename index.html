@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BoburjonAI</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<aside class="sidebar">
+
+<h1>🤖 BoburjonAI</h1>
+
+
+<button onclick="clearChat()">
+🗑 Tozalash
+</button>
+
+
+<h3>Tarix</h3>
+
+<div id="history"></div>
+
+
+<div class="dev">
+Developer: Boburjon.R
+</div>
+
+
+</aside>
+
+
+
+
+
+<main>
+
+
+<header>
+
+<h2>BoburjonAI</h2>
+
+
+<button onclick="darkMode()">
+🌙
+</button>
+
+</header>
+
+
+
+
+
+<div id="chat" class="chat">
+
+
+<div class="msg ai">
+
+🤖 Salom! Men BoburjonAI.
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="input">
+
+
+<button onclick="voice()">
+🎤
+</button>
+
+
+<input 
+id="text"
+placeholder="Xabar yozing..."
+onkeydown="sendEnter(event)"
+>
+
+
+<button onclick="send()">
+➤
+</button>
+
+
+</div>
+
+
+
+</main>
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
